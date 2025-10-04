@@ -1,0 +1,29 @@
+/* src/components/Stats.css */
+.stats-container {
+    display: flex;
+    justify-content: center; /* Center the stats horizontally */
+    gap: 100px; /* Large space between the stat items */
+    padding: 30px 20px 80px; /* Padding for the section */
+    max-width: 900px;
+    margin: 0 auto; /* Center the container itself */
+    border-top: 1px solid #eee; /* A subtle separator above the stats */
+    background-color: white; /* Ensure background is white */
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--color-primary); /* Use the primary green color */
+    line-height: 1.1;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}

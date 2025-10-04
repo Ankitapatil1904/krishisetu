@@ -1,0 +1,193 @@
+/* src/pages/Contact.css */
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* Page Header */
+.page-header-chip {
+    display: inline-block;
+    background-color: #e8f5e9; /* Light green */
+    color: var(--color-primary);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.contact-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin-bottom: 15px;
+}
+
+.contact-intro {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    color: var(--color-text-secondary);
+}
+
+/* --- Main Content Layout --- */
+.contact-main-content {
+    display: flex;
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* --- Left Column: Support Options --- */
+.support-options-panel {
+    flex: 1; /* Takes up 1/3 of the space */
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+}
+
+.support-block {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.contact-icon {
+    font-size: 2.5rem;
+    color: white;
+    background-color: var(--color-primary);
+    padding: 15px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.phone-support-block {
+    border-top: 5px solid var(--color-primary);
+}
+.email-support-block {
+    border-top: 5px solid #a5d6a7; /* Lighter green */
+}
+.mission-block {
+    border-top: 5px solid #81c784; /* Medium green */
+}
+
+.support-block h2 {
+    font-size: 1.4rem;
+    color: var(--color-primary);
+    margin-bottom: 5px;
+}
+
+.contact-detail {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin: 10px 0;
+}
+
+.availability-text, .authority-text {
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+}
+.response-time {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+/* --- Right Column: Contact Form --- */
+.contact-form-panel {
+    flex: 2; /* Takes up 2/3 of the space */
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.form-header-banner {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 25px 30px;
+    text-align: left;
+}
+
+.form-header-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.contact-form {
+    padding: 30px;
+    text-align: left;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group.half-width {
+    flex: 1;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    color: var(--color-dark);
+    margin-bottom: 8px;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+    resize: vertical;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    border-color: var(--color-primary);
+    outline: none;
+}
+
+/* Inquiries Section */
+.inquiries-section {
+    display: flex;
+    gap: 20px;
+    background-color: var(--color-light-background);
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.inquiry-block {
+    flex: 1;
+}
+
+.inquiry-block h4 {
+    color: var(--color-primary);
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.inquiry-block p {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+}
+
+.send-message-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}

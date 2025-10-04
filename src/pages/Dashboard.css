@@ -1,0 +1,142 @@
+/* src/pages/Dashboard.css */
+.dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- Welcome Banner Styling (Green Header) --- */
+.welcome-banner {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 30px 40px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.banner-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.banner-subtitle {
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+/* --- Metric Cards Grid --- */
+.metric-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.metric-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid; /* Creates the colored vertical line */
+}
+
+/* Color coding for cards, matching the design: */
+.total-predictions { border-color: var(--color-primary); } /* Green */
+.high-risk { border-color: #e57373; } /* Light Red */
+.moderate-risk { border-color: #ffb74d; } /* Orange/Yellow */
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.card-title {
+    font-size: 1rem;
+    color: var(--color-text-secondary);
+    font-weight: 600;
+}
+
+.stat-icon {
+    font-size: 1.5rem;
+}
+.high-risk .stat-icon { color: #e57373; }
+.moderate-risk .stat-icon { color: #ffb74d; }
+.total-predictions .stat-icon { color: var(--color-primary); }
+
+.card-value {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--color-dark);
+    line-height: 1;
+}
+
+.card-unit {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+    margin-top: 5px;
+}
+
+/* --- Main Content Layout (Recent Predictions & Quick Actions) --- */
+.dashboard-main-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Two-thirds for recent, one-third for actions */
+    gap: 30px;
+}
+
+.panel {
+    background-color: var(--color-light-background);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+}
+
+.panel-header {
+    font-size: 1.5rem;
+    color: var(--color-primary);
+    font-weight: 700;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+/* Recent Predictions Panel */
+.no-predictions-message {
+    text-align: center;
+    padding: 50px 0;
+    color: var(--color-text-secondary);
+    font-style: italic;
+}
+
+/* Quick Actions Panel */
+.quick-actions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.quick-action-btn {
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-icon {
+    margin-right: 10px;
+    font-size: 1.2rem;
+}
+
+.map-action {
+    /* Styles for the secondary (outline) button */
+    background-color: transparent; 
+    color: var(--color-primary); 
+    border: 2px solid var(--color-primary);
+}
+.map-action:hover {
+    background-color: white; 
+}

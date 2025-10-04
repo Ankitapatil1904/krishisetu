@@ -1,13 +1,65 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+/* src/index.css */
+/* Import a clean font, Poppins is a good match for the modern look */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+
+:root {
+  /* Define the main green color based on the design */
+  --color-primary: #38aC4F;
+  --color-dark: #222;
+  --color-text-secondary: #555;
+  --color-light-background: #f7f7f7;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Global Reset: Apply to all elements */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--color-dark);
+  background-color: white;
+  min-height: 100vh;
+}
+
+/* --- Utility Classes (Buttons) --- */
+
+/* Primary Button (Solid Green - e.g., "Get Started Today") */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none; 
+  transition: background-color 0.2s;
+  display: inline-flex; /* Use flex to align content (like the arrow) */
+  align-items: center;
+}
+
+.btn-primary:hover {
+  background-color: #2e8b41; /* Darker shade on hover */
+}
+
+/* Secondary Button (Outline Green - e.g., "Try Prediction Tool") */
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-primary);
+  padding: 12px 30px;
+  border: 2px solid var(--color-primary);
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-light-background);
 }

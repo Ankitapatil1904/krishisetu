@@ -1,0 +1,57 @@
+/* src/components/Hero.css */
+.hero-section {
+    display: flex;
+    justify-content: center;
+    padding: 80px 20px 40px; /* Top, horizontal, and bottom padding */
+    text-align: center;
+    background-color: white; /* Ensure background is white */
+}
+
+.hero-content {
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%; /* Ensure it takes full width within max-width */
+}
+
+.tagline-chip {
+    display: inline-flex; /* Use flex to easily center content if any */
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-light-background);
+    color: var(--color-primary);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    border: 1px solid var(--color-primary); /* Subtle border like in the image */
+    font-size: 0.95rem;
+}
+
+.hero-title {
+    font-size: 4rem;
+    font-weight: 800;
+    color: var(--color-dark);
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    max-width: 600px;
+    color: var(--color-text-secondary);
+    margin-bottom: 40px;
+}
+
+.cta-group {
+    display: flex;
+    gap: 20px; /* Space between the two buttons */
+}

@@ -1,0 +1,170 @@
+/* src/pages/Predict.css */
+
+.predict-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.predict-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: 40px;
+}
+
+/* --- Main Content Layout --- */
+.predict-main-content {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: stretch; /* Ensures both columns have equal height */
+}
+
+/* --- Form Card Styling (Left Column) --- */
+.form-card-wrapper {
+    flex: 0 0 450px; /* Fixed width for the form container */
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden; /* Contains the green banner */
+    text-align: left;
+}
+
+.form-header-banner {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 25px 30px;
+}
+
+.form-header-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.form-header-subtitle {
+    font-size: 0.95rem;
+    font-weight: 400;
+}
+
+.prediction-form {
+    padding: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    color: var(--color-dark);
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+    border-color: var(--color-primary);
+    outline: none;
+}
+
+.tip-text {
+    font-size: 0.9rem;
+    color: var(--color-primary);
+    background-color: #e8f5e9; /* Light green background for the tip */
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+.predict-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* --- Info Card Styling (Right Column) --- */
+.info-card-wrapper {
+    flex: 1; /* Takes up the remaining space */
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.ai-ready-block {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    text-align: center;
+}
+
+.ai-brain-icon {
+    font-size: 3rem;
+    color: var(--color-primary);
+    background-color: #e8f5e9;
+    padding: 15px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.ai-ready-block h3 {
+    font-size: 1.5rem;
+    color: var(--color-dark);
+    margin-bottom: 10px;
+}
+
+.ai-ready-block p {
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+}
+
+.how-it-works-block {
+    background-color: #e3f2fd; /* Light blue background for the info section */
+    border-radius: 10px;
+    padding: 30px;
+    text-align: left;
+}
+
+.how-it-works-block h4 {
+    font-size: 1.3rem;
+    color: #1e88e5; /* A blue color for the heading */
+    margin-bottom: 15px;
+}
+
+.how-it-works-block ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.how-it-works-block li {
+    color: #42a5f5; /* A slightly darker blue for the list text */
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Custom bullet point for list */
+.how-it-works-block li::before {
+    content: "•";
+    color: #1e88e5;
+    font-weight: bold;
+    display: inline-block; 
+    width: 1em;
+    margin-left: -1em;
+}

@@ -1,0 +1,104 @@
+/* src/pages/About.css */
+.about-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.page-header-chip {
+    display: inline-block;
+    background-color: var(--color-light-background);
+    color: var(--color-primary);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.about-title {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--color-dark);
+    margin-bottom: 20px;
+}
+
+.about-intro {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    max-width: 700px;
+    margin: 0 auto 60px;
+    color: var(--color-text-secondary);
+}
+
+/* --- Mission Section Layout --- */
+.mission-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    gap: 40px;
+    margin-bottom: 80px;
+    padding: 40px 0;
+}
+
+.mission-text-area {
+    flex: 1;
+}
+
+.section-heading {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin-bottom: 20px;
+}
+
+.mission-text-area p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+    color: var(--color-text-secondary);
+}
+
+.mission-graphic-placeholder {
+    flex: 0 0 300px; /* Fixed width for the graphic area */
+    background-color: var(--color-light-background);
+    border-radius: 10px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.icon-large {
+    font-size: 6rem;
+    color: var(--color-primary);
+}
+
+/* --- Features Grid --- */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.feature-block {
+    background-color: var(--color-light-background);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.feature-icon-wrapper {
+    margin-bottom: 15px;
+}
+
+.feature-block h4 {
+    color: var(--color-primary);
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.feature-block p {
+    color: var(--color-text-secondary);
+    font-size: 0.95rem;
+}

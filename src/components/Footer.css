@@ -1,0 +1,94 @@
+/* src/components/Footer.css */
+.footer-container {
+    background-color: var(--color-primary); /* Use the main green color */
+    color: white;
+    padding-top: 50px;
+    margin-top: 60px; /* Space between the page content and footer */
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-section {
+    max-width: 250px;
+}
+
+.footer-section h4 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+/* Brand Info Styling */
+.brand-info {
+    max-width: 350px;
+}
+
+.footer-logo-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.footer-logo-icon {
+    height: 35px;
+    filter: brightness(0) invert(1); /* Makes the green icon white for visibility */
+    margin-right: 10px;
+}
+
+.footer-logo-text {
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.footer-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Quick Links Styling */
+.quick-links ul {
+    list-style: none;
+}
+
+.quick-links li {
+    margin-bottom: 10px;
+}
+
+.quick-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.2s;
+}
+
+.quick-links a:hover {
+    color: #c8e6c9; /* Light green on hover */
+}
+
+/* Contact Us Styling */
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.icon-placeholder {
+    margin-right: 10px;
+    font-size: 1.2rem;
+}
+
+/* Copyright Bar Styling */
+.footer-copyright {
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6);
+}
